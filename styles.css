@@ -345,6 +345,7 @@ footer {
   padding-block: clamp(2.5rem, 8vw, 5rem);
 }
 .support h1 {
+  text-wrap: balance;
   font-size: clamp(2.75rem, 7vw, 5rem);
 }
 .support h2 {

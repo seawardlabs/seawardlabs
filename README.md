@@ -1,23 +1,17 @@
-# Seaward Labs Homepage
+# Seaward Labs website
 
-Static homepage for Seaward Labs, LLC.
+The homepage and Shoreglass pages are static HTML. They share [styles.css](styles.css).
 
-## Files
+## Shoreglass
 
-```text
-.
-├── CNAME
-├── README.md
-├── index.html
-└── styles.css
-```
+| Page | Source | Public address |
+| --- | --- | --- |
+| Privacy | [Edit privacy](privacy/shoreglass/index.html) | https://seawardlabs.com/privacy/shoreglass/ |
+| Terms | [Edit terms](terms/shoreglass/index.html) | https://seawardlabs.com/terms/shoreglass/ |
+| Support | [Edit support](support/shoreglass/index.html) | https://seawardlabs.com/support/shoreglass/ |
 
-## Local Preview
+Review these pages alongside the mobile app’s disclosure checklist when data collection, providers, retention periods, subscription terms or menu labels change. Check the links in the signed app and both store listings after publication.
 
-Open `index.html` directly in a browser, or run a simple local server from the repository root:
+## Local preview
 
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from this directory. Open [support](http://127.0.0.1:8000/support/shoreglass/) and follow both footer links. Check the pages on a phone and a desktop before publishing.
