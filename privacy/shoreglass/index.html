@@ -5,17 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Shoreglass privacy policy | Seaward Labs</title>
     <meta name="description" content="How Shoreglass uses your location, app activity and purchase information, and how to ask us to delete your data." />
-    <meta name="theme-color" content="#102f3b" />
+    <meta name="theme-color" content="#fff3de" />
     <link rel="canonical" href="https://seawardlabs.com/privacy/shoreglass/" />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css?v=2" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="masthead shell">
-      <a class="wordmark" href="/" aria-label="Seaward Labs home"
-        >seaward<span class="wordmark-rule" aria-hidden="true"></span
-        ><span class="labs">LABS</span></a
-      >
+        <a class="brand" href="/">
+          <svg viewBox="0 0 110 42" aria-hidden="true" fill="currentColor">
+            <path d="M0 39Q30 8 62 25Q86 39 110 13Q87 50 53 34Q29 22 0 41ZM21 20Q49 -8 77 10Q95 24 110 13Q92 33 66 19Q47 6 21 22Z"/>
+          </svg>
+          Seaward Labs
+        </a>
+        <nav aria-label="Shoreglass">
+          <a href="/support/shoreglass/">Support</a>
+          <a href="/privacy/shoreglass/" aria-current="page">Privacy</a>
+          <a href="/terms/shoreglass/">Terms</a>
+        </nav>
     </header>
     <main id="main" class="support shell">
       <h1>Shoreglass privacy policy</h1>
@@ -36,7 +44,7 @@
       <section aria-labelledby="analytics">
         <h2 id="analytics">How we use analytics</h2>
         <p>We use PostHog to see which features people use and spot problems such as failed downloads.</p>
-        <p>We share app activity, subscription status and phone operating system. Temporary IDs group actions from the same session. PostHog can see your IP address. We leave out your GPS location, searches, place details and receipts.</p>
+        <p>We share your app activity, subscription status and phone’s operating system with PostHog. Temporary IDs group actions from the same session. PostHog can see your IP address. We don’t send PostHog your GPS location, searches, place details or receipts.</p>
       </section>
       <section aria-labelledby="billing">
         <h2 id="billing">Subscriptions</h2>
@@ -51,7 +59,10 @@
       <section aria-labelledby="retention">
         <h2 id="retention">How long we keep information</h2>
         <p>PostHog keeps app activity for 12 months. Routine server logs can include the area you searched. Vercel keeps runtime logs for 30 days. Render keeps logs for seven days.</p>
-        <p>We use support emails to answer questions and purchase records to check or restore access. These records may outlast your subscription.</p>
+        <p>We use support emails to answer questions and purchase records to check or restore access. We may keep these records after your subscription ends.</p>
+      </section>
+      <section aria-labelledby="requests">
+        <h2 id="requests">Data requests</h2>
         <p>To ask for a copy, correction or deletion of your information, email <a href="mailto:hello@seawardlabs.com">hello@seawardlabs.com</a>. We may need to verify your request or keep records the law requires. Apple and Google manage their own purchase records.</p>
       </section>
     </main>
