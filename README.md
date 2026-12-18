@@ -1,6 +1,6 @@
 # Seaward Labs website
 
-The homepage and Shoreglass pages are static HTML. They share [styles.css](styles.css).
+The homepage and Shoreglass pages are static HTML. The homepage uses [home.css](home.css), coast.jpg, favicon.svg and social.jpg. The Shoreglass pages use [styles.css](styles.css).
 
 ## Shoreglass
 

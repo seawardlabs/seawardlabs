@@ -3,175 +3,80 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Seaward Labs | Software that does the legwork.</title>
+    <title>Seaward Labs | Closer to the ocean.</title>
     <meta
       name="description"
-      content="Seaward Labs is a small product studio building software for everyday tasks. Our first product, Seaward, brings local boating information into one brief."
+      content="We build tools that help more people explore the coast and spend time on the ocean safely."
     />
-    <meta name="theme-color" content="#102f3b" />
+    <meta name="theme-color" content="#ffe6c2" />
     <link rel="canonical" href="https://seawardlabs.com/" />
     <meta
       property="og:title"
-      content="Seaward Labs | Software that does the legwork."
+      content="Seaward Labs | Closer to the ocean."
     />
     <meta
       property="og:description"
-      content="A small product studio building software for everyday tasks. Starting with local boating briefs from Seaward."
+      content="We build tools that help more people explore the coast and spend time on the ocean safely."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://seawardlabs.com/" />
     <meta property="og:site_name" content="Seaward Labs" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23102f3b'/%3E%3Cpath d='M7 12h18M7 20h18' stroke='%23f3f1e9' stroke-width='2'/%3E%3C/svg%3E"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <meta property="og:image" content="https://seawardlabs.com/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Seaward Labs — Closer to the ocean. A sailboat heads out to sea past a lighthouse." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://seawardlabs.com/social.jpg" />
+    <meta name="twitter:image:alt" content="Seaward Labs — Closer to the ocean. A sailboat heads out to sea past a lighthouse." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="home.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="masthead shell">
-      <a class="wordmark" href="#" aria-label="Seaward Labs home"
-        >seaward<span class="wordmark-rule" aria-hidden="true"></span
-        ><span class="labs">LABS</span></a
-      >
-      <nav aria-label="Main navigation">
-        <a href="#approach">Our approach</a><a href="#seaward">Seaward</a
-        ><a href="mailto:hello@seawardlabs.com">Contact</a>
-      </nav>
-    </header>
-    <main id="main">
-      <section class="hero shell" aria-labelledby="hero-title">
-        <p class="eyebrow">Seaward Labs / Product studio</p>
-        <h1 id="hero-title">
-          Software that<br /><span>does the legwork.</span>
-        </h1>
-        <div class="hero-bottom">
-          <div>
-            <p class="lede">
-              We build software for everyday tasks, starting with boating. AI
-              helps pull information together and make it easier to use. You get
-              the result without having to write prompts or manage an agent.
-            </p>
-            <div class="actions">
-              <a class="button button-light" href="https://seaward.app/"
-                >Explore Seaward</a
-              ><a class="text-link" href="#approach">How we build</a>
-            </div>
-          </div>
-          <p class="hero-note">
-            A small product studio.<br />Currently focused on the marine world.
-          </p>
-        </div>
-        <div class="horizon" aria-hidden="true">
-          <span>SEAWARD LABS</span><i></i><span>CURRENT FOCUS / MARINE</span>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="coast" id="top">
+      <header>
+        <a class="brand" href="#top">
+          <svg viewBox="0 0 110 42" aria-hidden="true" fill="currentColor">
+            <path d="M0 39Q30 8 62 25Q86 39 110 13Q87 50 53 34Q29 22 0 41ZM21 20Q49 -8 77 10Q95 24 110 13Q92 33 66 19Q47 6 21 22Z"/>
+          </svg>
+          Seaward Labs
+        </a>
+        <nav aria-label="Main">
+          <a href="#vision">Our vision</a>
+          <a href="#seaward">Seaward</a>
+          <a href="mailto:hello@seawardlabs.com">Contact <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+      <div id="main" tabindex="-1">
+        <h1>Closer to<br>the ocean.</h1>
+        <p>We build tools that help more people explore the coast and spend time on the ocean safely.</p>
+        <a class="button" href="https://seaward.app/">Explore Seaward <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <main>
+      <section id="vision">
+        <h2>Our vision</h2>
+        <div>
+          <p class="display">A future where more people get to know and love the ocean through firsthand experience, and feel moved to protect it.</p>
+          <p>It’s easier to care for a place when it means something to you. A first trip out on the water or a stretch of coast you return to every summer can make the ocean feel like part of your life.</p>
+          <p>We want more people to have those experiences and to feel a stake in keeping the ocean healthy.</p>
         </div>
       </section>
-      <section class="approach" id="approach" aria-labelledby="approach-title">
-        <div class="shell">
-          <div class="section-label">
-            <span>01 / Our approach</span><span>How we work</span>
-          </div>
-          <div class="approach-intro">
-            <h2 id="approach-title">
-              Start with<br /><em>an actual problem.</em>
-            </h2>
-            <div class="intro-copy">
-              <p>
-                Checking conditions before a boat trip can mean working through
-                several sources. That takes time. Bringing the relevant
-                information into one brief is a job software can help with.
-              </p>
-              <p>
-                That's how we approach a product: find a task people already do,
-                take out some of the work, and keep setup to a minimum.
-              </p>
-            </div>
-          </div>
-          <div class="principles">
-            <article>
-              <span class="number">01</span>
-              <h3>One job at a time</h3>
-              <p>
-                Pick a specific task. Keep the product small enough to do it
-                well.
-              </p>
-            </article>
-            <article>
-              <span class="number">02</span>
-              <h3>AI where it helps</h3>
-              <p>
-                Use AI to organize and summarize information. Build the
-                interface around what people need to do.
-              </p>
-            </article>
-            <article>
-              <span class="number">03</span>
-              <h3>Make it checkable</h3>
-              <p>
-                People should be able to see where information comes from and
-                understand what a product can and can't do.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section
-        class="product shell"
-        id="seaward"
-        aria-labelledby="product-title"
-      >
-        <div class="section-label">
-          <span>02 / Our first product</span><span>Boating preparation</span>
-        </div>
-        <div class="product-layout">
-          <div class="product-title">
-            <p class="eyebrow">Seaward</p>
-            <h2 id="product-title">Before you<br /><em>head out.</em></h2>
-            <a class="button button-light" href="https://seaward.app/"
-              >Visit Seaward.app</a
-            >
-          </div>
-          <div class="product-details">
-            <p class="product-lede">
-              Local boating information,<br />in one brief.
-            </p>
-            <p>
-              Seaward is our first product. It brings together local marine
-              conditions, notices, and nearby context so boaters can spend less
-              time gathering information before a trip.
-            </p>
-            <ul class="product-list">
-              <li><span>01</span>Local marine conditions</li>
-              <li><span>02</span>Notices and advisories</li>
-              <li><span>03</span>Nearby context</li>
-            </ul>
-            <p class="source-note">
-              Use Seaward alongside official sources and navigation tools.
-              Decisions on the water remain the skipper's responsibility.
-            </p>
-          </div>
-        </div>
-      </section>
-      <section class="closing">
-        <div class="shell closing-layout">
-          <p class="eyebrow">What we're working on</p>
-          <p>
-            We're focused on Seaward and the marine world for now. The approach
-            applies to plenty of everyday tasks; this is the one we're working
-            on first.
-          </p>
+      <section id="seaward">
+        <h2>Our first product</h2>
+        <div>
+          <h3 class="display">Seaward</h3>
+          <p>Seaward is our coastal trip-planning tool.</p>
+          <a class="button" href="https://seaward.app/">Visit Seaward.app <span aria-hidden="true">↗</span></a>
+          <small>Use Seaward alongside official sources and navigation tools. Decisions on the water remain the skipper’s responsibility.</small>
         </div>
       </section>
     </main>
-    <footer class="shell">
-      <a class="footer-brand" href="#">Seaward Labs</a>
-      <div class="footer-bottom">
-        <p>© 2026 Seaward Labs, LLC</p>
-        <p>Software for everyday tasks.</p>
-        <a href="/support/shoreglass/">Shoreglass support</a>
-        <a href="mailto:hello@seawardlabs.com">hello@seawardlabs.com</a>
-      </div>
+    <footer>
+      <a href="#top">Seaward Labs ↑</a>
+      <a href="/support/shoreglass/">Shoreglass support</a>
+      <a href="mailto:hello@seawardlabs.com">hello@seawardlabs.com</a>
+      <small>© 2026 Seaward Labs, LLC</small>
     </footer>
   </body>
 </html>
